@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "image": "https://picsum.photos/seed/project1/400/300",
+    "title": "Portfolio Website",
+    "description": "A personal portfolio website to showcase projects and skills.",
+    "tags": ["HTML", "CSS", "JavaScript"],
+    "repoLink": "https://github.com/user/portfolio-website",
+    "demoLink": "https://user.github.io/portfolio-website"
+  },
+  {
+    "id": 2,
+    "image": "https://picsum.photos/seed/project2/400/300",
+    "title": "Todo App",
+    "description": "A simple todo list app with CRUD functionality.",
+    "tags": ["React", "CSS"],
+    "repoLink": "https://github.com/user/todo-app",
+    "demoLink": "https://todo-app-demo.vercel.app"
+  },
+  {
+    "id": 3,
+    "image": "https://picsum.photos/seed/project3/400/300",
+    "title": "Weather App",
+    "description": "Fetches real-time weather data using API.",
+    "tags": ["JavaScript", "API", "CSS"],
+    "repoLink": "https://github.com/user/weather-app",
+    "demoLink": "https://weather-app-demo.netlify.app"
+  },
+  {
+    "id": 4,
+    "image": "https://picsum.photos/seed/project4/400/300",
+    "title": "E-commerce UI",
+    "description": "Frontend UI for an e-commerce website.",
+    "tags": ["React", "Tailwind"],
+    "repoLink": "https://github.com/user/ecommerce-ui",
+    "demoLink": "https://ecommerce-ui-demo.vercel.app"
+  },
+  {
+    "id": 5,
+    "image": "https://picsum.photos/seed/project5/400/300",
+    "title": "Blog Platform",
+    "description": "A full-stack blogging platform with authentication.",
+    "tags": ["Node.js", "MongoDB", "Express"],
+    "repoLink": "https://github.com/user/blog-platform",
+    "demoLink": "https://blog-platform-demo.onrender.com"
+  },
+  {
+    "id": 6,
+    "image": "https://picsum.photos/seed/project6/400/300",
+    "title": "Chat Application",
+    "description": "Real-time chat app using WebSockets.",
+    "tags": ["Socket.io", "Node.js"],
+    "repoLink": "https://github.com/user/chat-app",
+    "demoLink": "https://chat-app-demo.vercel.app"
+  },
+  {
+    "id": 7,
+    "image": "https://picsum.photos/seed/project7/400/300",
+    "title": "Expense Tracker",
+    "description": "Track daily expenses with charts and reports.",
+    "tags": ["React", "Chart.js"],
+    "repoLink": "https://github.com/user/expense-tracker",
+    "demoLink": "https://expense-tracker-demo.netlify.app"
+  },
+  {
+    "id": 8,
+    "image": "https://picsum.photos/seed/project8/400/300",
+    "title": "Movie App",
+    "description": "Browse movies using TMDB API.",
+    "tags": ["React", "API"],
+    "repoLink": "https://github.com/user/movie-app",
+    "demoLink": "https://movie-app-demo.vercel.app"
+  },
+  {
+    "id": 9,
+    "image": "https://picsum.photos/seed/project9/400/300",
+    "title": "Notes App",
+    "description": "Create, edit, and delete notes with local storage.",
+    "tags": ["JavaScript", "LocalStorage"],
+    "repoLink": "https://github.com/user/notes-app",
+    "demoLink": "https://notes-app-demo.netlify.app"
+  },
+  {
+    "id": 10,
+    "image": "https://picsum.photos/seed/project10/400/300",
+    "title": "Authentication System",
+    "description": "JWT-based user authentication system.",
+    "tags": ["Node.js", "JWT", "MongoDB"],
+    "repoLink": "https://github.com/user/auth-system",
+    "demoLink": "https://auth-system-demo.onrender.com"
+  }
+]
